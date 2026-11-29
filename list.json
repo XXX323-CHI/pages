@@ -6,12 +6,7 @@
       "icon": "🏠",
       "description": "一切的开始"
     },
-    {
-      "name": "邮件服务",
-      "url": "https://mail.srecords.dpdns.org",
-      "icon": "📧",
-      "description": "邮件服务"
-    },
+
     {
       "name": "订阅提醒服务",
       "url": "https://day.srecords.dpdns.org",
@@ -24,18 +19,8 @@
       "icon": "📚",
       "description": "挂载服务"
     },
-    {
-      "name": "邮件发送服务",
-      "url": "javascript:location.reload();",
-      "icon": "🚫",
-      "description": "send.为邮件发送服务无法直接访问"
-    },
-    {
-      "name": "邮件查看服务",
-      "url": "javascript:location.reload();",
-      "icon": "🚫",
-      "description": "mailbackend.为邮件查看服务无法直接访问"
-    },
+
+
     {
       "name": "网页目录",
       "url": "javascript:location.reload();",
